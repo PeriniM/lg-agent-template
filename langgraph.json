@@ -1,0 +1,19 @@
+{
+    "graphs": {
+      "my_agent": "./src/agent/graph.py:agent"
+    },
+    "env": ".env",
+    "python_version": "3.11",
+    "dependencies": ["."],
+    "image_distro": "wolfi",
+    "http": {
+      "disable_studio_auth": true,
+      "allow_origins": "*",
+      "allow_methods": "*",
+      "allow_headers": "*",
+      "configurable_headers": {
+        "exclude": ["*"],
+        "include": ["authorization"]
+      }
+    }
+  }
